@@ -1,0 +1,14 @@
+{
+  "name": "resume-job-matcher",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "matcher"
+  ],
+  "scripts": {
+    "dev": "npm --prefix matcher run dev",
+    "test": "npm --prefix matcher test",
+    "typecheck": "npm --prefix matcher run typecheck",
+    "build": "npm --prefix matcher run build"
+  }
+}
