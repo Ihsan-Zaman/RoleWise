@@ -1,6 +1,6 @@
 // Serverless REST endpoint: POST /api/match
 // The API key is read here, on the server, so it never reaches the browser.
-import { MAX_TEXT_LENGTH } from "../shared/limits";
+import { MAX_TEXT_LENGTH } from "../shared/limits.js";
 
 export interface MatchResult {
   score: number;
